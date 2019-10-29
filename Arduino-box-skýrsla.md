@@ -1,4 +1,4 @@
-## skýrsla úr hönnununi á 3D pretuðu boxi fyrir Arduino í tinkercad.com
+### skýrsla úr hönnununi á 3D pretuðu boxi fyrir Arduino í [Tinkercad](https://www.tinkercad.com)
 
 Ég byrjaði á að hanna box sem Arduino passar í og gerði tvö göt sem lokin passa inn í
 * lengd: 98mm
