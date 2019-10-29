@@ -43,3 +43,6 @@ en svo fattaði ég að pinnarnir vor of litlir þannig ég hætti við það og
 þannig ég endur hannað boxið með smá breytingum t.d. ég stækkaði holurnar fyrir lokið hætti við gröfina og gerði holur fyrir skrúfur í botninum af boxinu og ég bætti við gællunafnið mitt á lokið.
 ![](https://i.imgur.com/wIyJoKc.png)
 ![](https://i.imgur.com/4B7Ebbk.png)
+***
+Þá pretaði ég það ú og var kominn með tilbúið box.
+
